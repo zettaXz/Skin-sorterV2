@@ -708,7 +708,7 @@ main{max-width:1400px}
     <span class="hint" id="msg">กดค้างที่รูปเพื่อบันทึกลงเครื่อง</span>
     <button id="zoomBtn" type="button">🔍 ดูขนาดจริง</button>
     <button id="toCollage" hidden>➕ เพิ่มเข้าคอลลาจ</button>
-    <button id="save" class="primary">บันทึกไฟล์</button>
+    <button id="save" class="primary" style="order:-1;flex:1 0 100%;min-height:52px;font-size:17px">⬇ บันทึกรูป</button>
     <button id="close">ปิด</button>
   </div>
 </dialog>
@@ -1312,7 +1312,7 @@ main{max-width:1400px}
     $('toCollage').hidden=!poster; $('expScaleL').hidden=!poster; $('expScale').value=$('scale').value;
     $('pdfPageL').hidden=$('expFmt').value!=='pdf';
     $('msg').textContent=dl?'ตรวจดูภาพ ปรับความชัด เลือกรูปแบบไฟล์ แล้วกดบันทึก':'กดค้างที่รูปเพื่อบันทึกลงเครื่อง';
-    expPreview(false); if(!dlg.open) dlg.showModal();
+    expPreview(false); if(!dlg.open){ dlg.showModal(); $('expFmt').value='png'; $('pdfPageL').hidden=true; $('save').click(); }
   }
   function pdfFromJpeg(jpg,w,h,mode){
     var pw,ph,iw,ih,ix=0,iy=0,k;
@@ -1359,7 +1359,13 @@ main{max-width:1400px}
     makeFinal(fmt).then(function(o){
       /* show the full-size file in the dialog so long-press works when download is blocked */
       var show=fmt==='pdf'?Promise.resolve():blobToData(o.blob).then(function(u){ clearTimeout(expT); $('out').style.webkitTouchCallout='default'; $('out').src=u; shown=true; });
-      return show.then(function(){ if(!dl) throw {code:'unavailable'}; return dl.save({filename:o.name,data:o.blob}); });
+      return show.then(function(){
+        /* phone outside Claude: share sheet saves straight to Photos */
+        var file=null; try{ if(!(window.claude&&window.claude.use)&&fmt!=='pdf'&&matchMedia('(pointer:coarse)').matches){ var f=new File([o.blob],o.name,{type:o.blob.type}); if(navigator.canShare&&navigator.canShare({files:[f]})) file=f; } }catch(e){}
+        var down=function(){ if(!dl) throw {code:'unavailable'}; return dl.save({filename:o.name,data:o.blob}); };
+        if(!file) return down();
+        return navigator.share({files:[file]}).catch(function(e){ if(e&&e.name==='AbortError') throw {code:'declined'}; return down(); });
+      });
     })
       .then(function(){ $('msg').textContent='ส่งไฟล์ให้บันทึกแล้ว'+(shown?' ถ้าไม่มีไฟล์ขึ้น ให้กดค้างที่รูปเพื่อบันทึก':''); })
       .catch(function(e){ var c=e&&e.code; $('msg').textContent=c==='declined'?'ยกเลิกการบันทึก':(shown?'ปุ่มบันทึกใช้ไม่ได้ในหน้านี้ ให้กดค้างที่รูปเพื่อบันทึก':'บันทึกไม่ได้')+(c?' ('+c+')':''); })
