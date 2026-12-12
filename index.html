@@ -186,8 +186,8 @@ button:active,.btn:active{transform:translateY(1px)}
 .crow button{min-height:36px;min-width:36px;padding:0 8px}
 
 /* ---- theme: dark / light ---- */
-:root[data-theme="dark"]{color-scheme:dark;--bg:#0b0b0c;--surface:#151517;--surface2:#1b1b1e;--field:#101012;--line:#2a2a2e;--ink:#f5f5f6;--muted:#9c9ca6;--accent:#ff8a1f;--accent-ink:#1c1100;--nav:rgba(24,24,27,.72);--ok:#4cc38a}
-:root[data-theme="light"]{color-scheme:light;--bg:#f4f2ee;--surface:#ffffff;--surface2:#faf8f5;--field:#ffffff;--line:#e4e0d8;--ink:#17171a;--muted:#6c6a64;--accent:#ff7a00;--accent-ink:#ffffff;--nav:rgba(255,255,255,.8);--ok:#2f9e6a}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0b0b0c;--surface:#151517;--surface2:#1b1b1e;--field:#101012;--line:#2a2a2e;--ink:#f5f5f6;--muted:#9c9ca6;--accent:#b9a5ff;--accent-ink:#150e2e;--nav:rgba(24,24,27,.72);--ok:#4cc38a}
+:root[data-theme="light"]{color-scheme:light;--bg:#f4f2ee;--surface:#ffffff;--surface2:#faf8f5;--field:#ffffff;--line:#e4e0d8;--ink:#17171a;--muted:#6c6a64;--accent:#6d4fe0;--accent-ink:#ffffff;--nav:rgba(255,255,255,.8);--ok:#2f9e6a}
 html,body{background:var(--bg)}
 body{color:var(--ink);accent-color:var(--accent)}
 input,select,button{accent-color:var(--accent)}
@@ -247,7 +247,7 @@ main{max-width:1400px}
 .sstage{position:relative;width:100%;line-height:0;border-radius:12px;overflow:hidden;margin:auto}
 .sstage>img{width:100%;display:block}
 #sBoxes{position:absolute;inset:0}
-.sbox{position:absolute;box-sizing:border-box;border:2px solid var(--accent);background:rgba(255,138,31,.14);color:#fff;font-size:.78rem;line-height:1;padding:3px 5px;text-shadow:0 1px 2px #000}
+.sbox{position:absolute;box-sizing:border-box;border:2px solid var(--accent);background:rgba(185,165,255,.14);color:#fff;font-size:.78rem;line-height:1;padding:3px 5px;text-shadow:0 1px 2px #000}
 .sbox.off{border-style:dashed;opacity:.45;background:transparent}
 .srow{display:grid;grid-template-columns:auto 56px 1fr;gap:8px;align-items:center;background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:8px;margin-bottom:8px}
 .srow .ssel{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:.8rem;color:var(--muted)}
@@ -288,13 +288,13 @@ main{max-width:1400px}
 .nb{position:absolute;top:1px;right:1px;min-width:18px;height:18px;border-radius:9px;padding:0 5px;background:var(--accent);color:var(--accent-ink);font-size:.68rem;font-weight:800;display:flex;align-items:center;justify-content:center;line-height:1;box-shadow:0 0 0 2px var(--nav,var(--bg))}
 .nb.pop{animation:nbpop .5s}
 @keyframes nbpop{0%{transform:scale(.4)}60%{transform:scale(1.4)}100%{transform:scale(1)}}
-.nplus{position:absolute;top:-7px;right:-6px;background:#fff;color:#1c1100;font-size:.72rem;font-weight:800;padding:2px 8px;border-radius:999px;pointer-events:none;box-shadow:0 2px 8px rgba(0,0,0,.35);animation:nplus 1.25s ease-out forwards;z-index:3}
+.nplus{position:absolute;top:-7px;right:-6px;background:#fff;color:#150e2e;font-size:.72rem;font-weight:800;padding:2px 8px;border-radius:999px;pointer-events:none;box-shadow:0 2px 8px rgba(0,0,0,.35);animation:nplus 1.25s ease-out forwards;z-index:3}
 @keyframes nplus{0%{opacity:0;transform:translateY(8px) scale(.7)}18%{opacity:1;transform:translateY(-6px) scale(1.1)}100%{opacity:0;transform:translateY(-14px) scale(1)}}
 .rnum{min-width:20px;height:20px;border-radius:10px;padding:0 6px;background:var(--accent);color:var(--accent-ink);font-size:.7rem;font-weight:800;display:inline-flex;align-items:center;justify-content:center;line-height:1}
 .rchips{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;max-width:62%}
 .rchip{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:4px 6px 4px 10px;min-height:34px;font-size:.82rem;background:var(--surface2);border:1px solid var(--line);color:var(--ink)}
 .rchip i{width:9px;height:9px;border-radius:50%;display:inline-block}
-.rchip.on{border-color:var(--accent);background:rgba(255,138,31,.16)}
+.rchip.on{border-color:var(--accent);background:rgba(185,165,255,.16)}
 #wsLib .preview-heading{flex-wrap:wrap;gap:10px}
 @media(max-width:760px){.rchips{max-width:100%;justify-content:flex-start}}
 .lsec{margin-bottom:22px}
@@ -385,7 +385,88 @@ main{max-width:1400px}
 .qrow label{display:flex;flex-direction:column;gap:3px;font-size:.8rem;color:var(--muted)}
 .qrow label b{color:var(--ink);margin-left:6px}
 .qrow select{width:100%}
+/* ---- v6 premium polish ---- */
+:root{--grad:linear-gradient(135deg,#e4d9ff 0%,#b9a5ff 52%,#8b6cf0 100%);--glow:rgba(185,165,255,.34);--gold:rgba(185,165,255,.22)}
+:root[data-theme="dark"]{--bg:#09090a;--surface:#131315;--surface2:#19191c;--field:#0e0e10;--line:#27272c}
+:root[data-theme="dark"] body{background:radial-gradient(900px 480px at 8% -8%,rgba(185,165,255,.11),transparent 62%),radial-gradient(700px 420px at 100% 0,rgba(200,180,255,.06),transparent 60%),var(--bg);background-attachment:fixed}
+.nav-pill{border-color:var(--gold);box-shadow:0 10px 40px rgba(0,0,0,.22)}
+.logo{background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-size:1.35rem}
+.nav-tabs .tab.on{background:var(--grad);color:#150e2e;box-shadow:0 4px 14px var(--glow)}
+.cta,.primary{background:var(--grad);color:#150e2e;border-color:transparent;box-shadow:0 6px 18px var(--glow)}
+.tools-panel,.preview-canvas,.projbar{border-color:var(--gold);border-radius:24px}
+.tools-panel{box-shadow:0 20px 60px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.04)}
+.section-label{display:flex;align-items:center;gap:10px;font-size:1rem}
+.section-label::before{content:"";width:4px;height:18px;border-radius:4px;background:var(--grad);flex:none}
+.section-label.sec-toggle{justify-content:flex-start}
+.section-label.sec-toggle::after{margin-left:auto}
+.tools-panel>.deco,.tools-panel>#pfields,.tools-panel>#fontPanel{border-radius:18px}
+.tools-panel .deco select,.tools-panel .deco input.t,.tool-row select,.pf{border-radius:12px}
+select:focus-visible,input.t:focus-visible,button:focus-visible,.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;box-shadow:0 0 0 5px rgba(185,165,255,.16)}
+button:not(.primary):not(.tab):hover,.btn:not(.primary):hover{border-color:var(--accent)}
+/* add-image buttons: bold and easy to spot */
+.add-btn{min-height:58px;font-size:1.08rem;gap:10px;border-radius:16px;background:var(--grad);color:#150e2e;border:0;box-shadow:0 10px 28px var(--glow),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .15s,box-shadow .15s}
+.add-btn:hover{transform:translateY(-2px);box-shadow:0 14px 34px var(--glow),inset 0 1px 0 rgba(255,255,255,.35)}
+#heroBtn,#avBtn,#fontBtn,#pLib,#heroLib,#cLib,.add-btn.addish{background:rgba(185,165,255,.1);border:1px solid rgba(185,165,255,.55);color:var(--accent);font-weight:700}
+.add-btn.addish{border:1.5px dashed var(--accent);min-height:50px;font-size:1rem;box-shadow:none}
+.add-btn.addish:hover{background:rgba(185,165,255,.2);box-shadow:none}
+#empty.drop,#cEmpty.drop{border-color:rgba(185,165,255,.4)}
+.intro .steps b{background:var(--grad);color:#150e2e}
+.itx{display:grid;gap:6px}
+.itx .idel{color:#ff7b7b;min-height:34px;font-size:.85rem}
+.itx .ichk{display:flex;align-items:center;gap:8px;font-size:.9rem}
+#items .it[data-bd="1"] img{box-sizing:border-box;border:.3cqw solid #fff;border-radius:.8cqw}
+/* ---- v6.1 nav fit ---- */
+.nav-pill{flex-wrap:nowrap;gap:10px;padding:8px 10px 8px 18px;border-radius:999px}
+.logo{font-size:1.15rem}
+.nav-tabs{min-width:0;overflow-x:auto;scrollbar-width:none}
+.nav-tabs::-webkit-scrollbar{display:none}
+.nav-tabs .tab{padding:8px 13px;font-size:.9rem;min-height:40px}
+.theme-btn .tl{display:none}
+.cta{padding:9px 18px;font-size:.92rem;min-height:42px;white-space:nowrap}
+@media(max-width:760px){.nav-pill{flex-wrap:wrap;border-radius:26px}.nav-tabs{order:3;width:100%}}
+/* ---- v6.2 home sections ---- */
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:18px 0}
+.feat{display:grid;gap:4px;padding:16px;border:1px solid var(--line);border-radius:18px;background:var(--surface);transition:transform .18s,border-color .18s}
+.feat:hover{transform:translateY(-3px);border-color:var(--accent)}
+.feat span{font-size:1.5rem}.feat b{font-size:1rem}.feat small{color:var(--muted,#9a9aa6);line-height:1.5}
+.sitefoot{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;align-items:center;max-width:1400px;margin:32px auto 0;padding:20px 22px calc(20px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);color:var(--muted,#9a9aa6);font-size:.85rem}
+.sitefoot strong{color:var(--accent)}
+/* ---- v6.3 desktop 3-panel ---- */
+.qlib{display:none}
+@media(min-width:1280px){
+ #wsPoster,#wsCollage{grid-template-columns:270px minmax(0,1fr) 380px;gap:20px}
+ #wsPoster>.qlib,#wsCollage>.qlib{display:block;order:1;position:sticky;top:96px;max-height:calc(100vh - 116px);overflow:auto}
+ #wsPoster>:not(.tools-panel),#wsCollage>:not(.tools-panel){order:2}
+ #wsPoster>.tools-panel:not(.qlib),#wsCollage>.tools-panel:not(.qlib){order:3}
+}
+.qq{width:100%;margin:10px 0;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--field);color:inherit;font:inherit}
+.qgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.qgrid button{display:grid;gap:4px;padding:6px;border:1px solid var(--line);border-radius:12px;background:var(--surface2);color:inherit;cursor:pointer;text-align:center;transition:transform .15s,border-color .15s}
+.qgrid button:hover{transform:translateY(-2px);border-color:var(--accent)}
+.qgrid img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px;background:#000}
+.qgrid span{font-size:.72rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.qempty{grid-column:1/-1;color:var(--muted,#9a9aa6);font-size:.85rem;line-height:1.6;padding:8px 2px}
+.qmore{width:100%;margin-top:12px}
+/* ---- v7.1 premium studio tokens ---- */
+:root[data-theme="dark"]{--bg:#111318;--surface:#20232b;--surface2:#272b34;--field:#171a20;--line:#343842}
+:root[data-theme="dark"] body{background:radial-gradient(900px 480px at 8% -8%,rgba(185,165,255,.10),transparent 62%),#111318;background-attachment:fixed}
+.nav-pill{border-radius:16px}
+.tools-panel,.preview-canvas,.projbar,.feat,.sitefoot{border-radius:14px}
+.tools-panel>.deco,.tools-panel>#pfields,.tools-panel>#fontPanel{border-radius:12px}
+button,.btn,.pbtn,select,input.t,.qq,.qgrid button{border-radius:12px}
+.nav-tabs{border-radius:14px}.nav-tabs .tab{border-radius:10px}
+.add-btn{border-radius:12px}
+.add-btn,.cta,.primary,.nav-tabs .tab.on{box-shadow:0 4px 16px rgba(185,165,255,.22)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#111318">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="SkinVault">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
 </head>
 <body>
 <main>
@@ -409,6 +490,7 @@ main{max-width:1400px}
     <h1>เรียงสกิน<br><em>ทำโปสเตอร์ขายไอดี</em></h1>
     <p class="sub">เพิ่มรูป ตั้งชื่อ จัดเรียง ตกแต่ง แล้วดาวน์โหลดเป็นภาพ PNG / JPG / PDF พร้อมโพสต์ ทำเป็นโปสเตอร์เดี่ยวหรือรวมหลายไอดีเป็นคอลลาจได้ในหน้าเดียว งานบันทึกให้อัตโนมัติ</p>
     <ol class="steps"><li><b>1</b><span>เพิ่มรูปสกิน หรือเลือกจากคลังรูป</span></li><li><b>2</b><span>ตั้งค่ารูปหลัก ราคา สไตล์ และไอเท็ม</span></li><li><b>3</b><span>กด “ดูภาพและบันทึก” เลือก PNG / JPG / PDF</span></li></ol>
+    <div class="feats"><div class="feat"><span>🖱️</span><b>จัดเรียงลากวาง</b><small>ลากสลับลำดับการ์ด ปรับขนาด ย้ายไอเท็มได้อิสระ</small></div><div class="feat"><span>🗂️</span><b>คลังรูปใช้ซ้ำ</b><small>เก็บการ์ด รูปหลัก รูปโปรไฟล์ ค้นหาและกรองตามระดับ</small></div><div class="feat"><span>🖼️</span><b>ส่งออกคมชัด</b><small>PNG, JPG และ PDF ภาพตรงกับตัวอย่างที่เห็น</small></div><div class="feat"><span>💾</span><b>บันทึกอัตโนมัติ</b><small>กลับมาแก้งานต่อได้ ย้อนกลับ/ทำซ้ำได้</small></div></div>
     <button type="button" class="pbtn primary" id="introClose">เริ่มใช้งาน</button>
   </section>
 
@@ -427,6 +509,7 @@ main{max-width:1400px}
     <div class="pstatus" role="status" aria-live="polite"><b id="pNote"></b><span id="pStatus">บันทึกอัตโนมัติ: เริ่มทำงานแล้ว</span></div>
   </div>
   <div class="workspace" id="wsPoster">
+<aside class="tools-panel qlib" id="qlP" data-kind="card"><div class="panel-heading"><span>🗂️</span><div><strong>คลังสกิน</strong><small class="qcount">0 รูป</small></div></div><input type="search" class="qq" placeholder="ค้นหาชื่อสกิน..." aria-label="ค้นหาในคลัง"><div class="qgrid"></div><button type="button" class="qmore">เปิดคลังรูปเต็ม →</button></aside>
     <aside class="tools-panel">
       <div class="panel-heading"><span>🧰</span><div><strong>เครื่องมือจัดการ</strong><small>ปรับแต่งการ์ดและรูปแบบผลงาน</small></div></div>
       <div class="bar">
@@ -508,7 +591,7 @@ main{max-width:1400px}
     <label class="wide">ซูมรูปหลัก<input id="hz" type="range" min="1" max="3" step="0.05" value="1"></label>
     <label class="wide">ความยาวแถบหัวข้อ (HERO / SKIN)<input id="bw" type="range" min="30" max="100" step="1" value="100"></label>
     <label class="wide">ตำแหน่งแถบ ซ้าย–ขวา<input id="bx" type="range" min="0" max="100" step="1" value="50"></label>
-    <div class="wide itsec"><div class="section-label" style="margin:8px 0 0">🎟️ ไอเท็มบนรูปหลัก</div><div class="itbar"><button type="button" id="iMove" aria-pressed="false">จัดวางไอเท็ม: ปิด</button><button type="button" id="iReset">รีเซ็ตตำแหน่ง</button></div><label class="wide"><span>รูปแบบตัวเลขจำนวนไอเท็ม</span><select id="cstyle"><option value="cap">แคปซูลเข้ม (แบบเกม)</option><option value="plain">ตัวเลขเรียบ (แบบเดิม)</option></select></label><div id="itemList"></div></div>
+    <div class="wide itsec"><div class="section-label" style="margin:8px 0 0">🎟️ ไอเท็มบนรูปหลัก</div><div class="itbar"><button type="button" id="iMove" aria-pressed="false">จัดวางไอเท็ม: ปิด</button><button type="button" id="iReset">รีเซ็ตตำแหน่ง</button></div><label class="wide"><span>รูปแบบตัวเลขจำนวนไอเท็ม</span><select id="cstyle"><option value="cap">แคปซูลเข้ม (แบบเกม)</option><option value="plain">ตัวเลขเรียบ (แบบเดิม)</option></select></label><label class="btn add-btn addish" for="itemFile" tabindex="0" id="itemAdd">＋ เพิ่มอุปกรณ์จากรูปของฉัน</label><input id="itemFile" type="file" accept="image/*" multiple><span class="hint">ใช้ทำกล่องรูน กล่อง Miracle หรือรูปอะไรก็ได้ แล้วลากวางบนรูปหลัก</span><div id="itemList"></div></div>
     <div class="pf wide"><span id="pfIdA">ID :</span><input id="fid" type="text" inputmode="numeric" placeholder="034" maxlength="10" aria-label="เลข ID"></div>
     <div class="pf wide"><span>HERO</span><input id="fhero" type="text" inputmode="numeric" placeholder="14" maxlength="4" aria-label="จำนวนฮีโร่"><span>SKIN</span><input id="fskin" type="text" inputmode="numeric" placeholder="2" maxlength="4" aria-label="จำนวนสกิน"></div>
     <div class="pf wide"><span>ราคา</span><input id="fprice" type="text" inputmode="numeric" placeholder="120" maxlength="8" aria-label="ราคา"><span>.-</span></div>
@@ -550,6 +633,7 @@ main{max-width:1400px}
     </section>
   </div>
 <div class="workspace" id="wsCollage" hidden>
+<aside class="tools-panel qlib" id="qlC" data-kind=""><div class="panel-heading"><span>🗂️</span><div><strong>คลังสกิน</strong><small class="qcount">0 รูป</small></div></div><input type="search" class="qq" placeholder="ค้นหาชื่อสกิน..." aria-label="ค้นหาในคลัง"><div class="qgrid"></div><button type="button" class="qmore">เปิดคลังรูปเต็ม →</button></aside>
     <aside class="tools-panel">
       <div class="panel-heading"><span>🧩</span><div><strong>ทำคอลลาจ</strong><small>รวมหลายโปสเตอร์ให้เห็นรายละเอียดทุกไอดีในภาพเดียว</small></div></div>
       <div class="bar">
@@ -708,7 +792,7 @@ main{max-width:1400px}
     <span class="hint" id="msg">กดค้างที่รูปเพื่อบันทึกลงเครื่อง</span>
     <button id="zoomBtn" type="button">🔍 ดูขนาดจริง</button>
     <button id="toCollage" hidden>➕ เพิ่มเข้าคอลลาจ</button>
-    <button id="save" class="primary" style="order:-1;flex:1 0 100%;min-height:52px;font-size:17px">⬇ บันทึกรูป</button>
+    <button id="save" class="primary">บันทึกไฟล์</button>
     <button id="close">ปิด</button>
   </div>
 </dialog>
@@ -813,16 +897,16 @@ main{max-width:1400px}
     {key:'rune',name:'รูน',x:.397,y:.575,s:.063,show:false,count:'',cap:'',pick:'39',picks:['36','39']},
     {key:'skinbox',name:'กล่องสกิน Miracle',x:.304,y:.50,s:.079,show:false,count:'',cap:'[ กล่องสกิน Miracle ]'}
   ];
-  var DEFPOS=ITEMS.map(function(i){return {x:i.x,y:i.y,s:i.s};});
+  var DEFPOS=ITEMS.map(function(i){return {x:i.x,y:i.y,s:i.s};}), BUILTIN=ITEMS.length, cseq=0;
   var itemImgs=[], itemMode=false, avImg=null;
   function fmtCount(raw){ var t=String(raw||'').trim(), m=t.match(/^[xX×]?\s*([\d,]+)$/); if(!m) return {pre:'',num:t}; return {pre:'×',num:m[1].replace(/,/g,'').replace(/\B(?=(\d{3})+(?!\d))/g,',')}; }
-  function itSrc(it){return it.key==='rune'?ASSET['rune'+it.pick]:ASSET[it.key];}
+  function itSrc(it){return it.url?it.url:(it.key==='rune'?ASSET['rune'+it.pick]:ASSET[it.key]);}
   function clamp01(v){return Math.min(.98,Math.max(0,v));}
   function renderItems(){
     var box=$('items'); box.innerHTML='';
     ITEMS.forEach(function(it){
       if(!it.show) return;
-      var el=document.createElement('div'); el.className='it'; el.dataset.key=it.key;
+      var el=document.createElement('div'); el.className='it'; el.dataset.key=it.key; if(it.border) el.dataset.bd='1';
       el.style.left=(it.x*100)+'%'; el.style.top=(it.y*100)+'%'; el.style.setProperty('--s',(it.s*100)+'cqw');
       if(it.cap){var c=document.createElement('div'); c.className='icap'; c.textContent=it.cap; el.appendChild(c);}
       var row=document.createElement('div'); row.className='irow';
@@ -867,9 +951,31 @@ main{max-width:1400px}
       q('.icount').addEventListener('input',function(){it.count=this.value.trim(); renderItems();});
       q('.icapin').addEventListener('input',function(){it.cap=this.value.trim(); renderItems();});
       q('.isize').addEventListener('input',function(){it.s=(+this.value)/100; renderItems();});
+      if(it.custom){
+        var ex=document.createElement('div'); ex.className='itx';
+        ex.innerHTML='<label class="ichk"><input type="checkbox" class="ibd"> ใส่กรอบขาวรอบรูป</label><button type="button" class="idel">🗑 ลบอุปกรณ์นี้</button>';
+        d.appendChild(ex);
+        var bd=ex.querySelector('.ibd'); bd.checked=!!it.border;
+        bd.addEventListener('change',function(){it.border=this.checked; renderItems();});
+        ex.querySelector('.idel').addEventListener('click',function(){var k=ITEMS.indexOf(it); if(k>=BUILTIN){ITEMS.splice(k,1); DEFPOS.splice(k,1); buildItemUI(); renderItems();}});
+      }
       list.appendChild(d);
     });
   }
+  function addCustomItems(files){
+    var list=Array.prototype.filter.call(files,function(f){return /^image\//.test(f.type);});
+    if(!list.length) return;
+    Promise.all(list.map(function(f){return prep(f,700).then(function(u){return {u:u,n:(f.name||'อุปกรณ์').replace(/\.[^.]+$/,'')};});})).then(function(rs){
+      rs.forEach(function(r){
+        var n=ITEMS.length-BUILTIN, p={x:Math.min(.9,.30+(n%6)*.08),y:.62,s:.08};
+        ITEMS.push({key:'c'+Date.now().toString(36)+(++cseq),name:r.n,custom:true,url:r.u,x:p.x,y:p.y,s:p.s,show:true,count:'',cap:'',border:false});
+        DEFPOS.push(p);
+      });
+      buildItemUI(); renderItems();
+    });
+  }
+  $('itemFile').addEventListener('change',function(){addCustomItems(this.files); this.value='';});
+  $('itemAdd').addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();$('itemFile').click();}});
   function setIM(v){
     itemMode=v; $('iMove').setAttribute('aria-pressed',v?'true':'false');
     $('iMove').textContent='จัดวางไอเท็ม: '+(v?'เปิด (ลากไอเท็มบนภาพ)':'ปิด');
@@ -878,7 +984,7 @@ main{max-width:1400px}
   $('iMove').addEventListener('click',function(){ if(!itemMode&&moveOn) $('hMove').click(); setIM(!itemMode); });
   $('hMove').addEventListener('click',function(){ if(moveOn&&itemMode) setIM(false); });
   $('iReset').addEventListener('click',function(){
-    ITEMS.forEach(function(it,i){it.x=DEFPOS[i].x; it.y=DEFPOS[i].y; it.s=DEFPOS[i].s;});
+    ITEMS.forEach(function(it,i){var d0=DEFPOS[i]; if(d0){it.x=d0.x; it.y=d0.y; it.s=d0.s;}});
     buildItemUI(); renderItems();
   });
   buildItemUI(); renderItems();
@@ -1118,7 +1224,7 @@ main{max-width:1400px}
       }
       var fc=fmtCount(it.count), capsule=!!it.count&&$('cstyle').value==='cap';
       function drawIcon(){
-        if(gvF&&(it.key==='rune'||it.key==='skinbox')){ var rad=w*.008; ctx.save(); rr(ctx,L,T+capH,sw,sh,rad); ctx.clip(); ctx.drawImage(im,L,T+capH,sw,sh); ctx.strokeStyle='#fff'; ctx.lineWidth=w*.006; rr(ctx,L,T+capH,sw,sh,rad); ctx.stroke(); ctx.restore(); }
+        if(it.border||(gvF&&(it.key==='rune'||it.key==='skinbox'))){ var rad=w*.008; ctx.save(); rr(ctx,L,T+capH,sw,sh,rad); ctx.clip(); ctx.drawImage(im,L,T+capH,sw,sh); ctx.strokeStyle='#fff'; ctx.lineWidth=w*.006; rr(ctx,L,T+capH,sw,sh,rad); ctx.stroke(); ctx.restore(); }
         else ctx.drawImage(im,L,T+capH,sw,sh);
       }
       if(capsule){
@@ -1312,7 +1418,7 @@ main{max-width:1400px}
     $('toCollage').hidden=!poster; $('expScaleL').hidden=!poster; $('expScale').value=$('scale').value;
     $('pdfPageL').hidden=$('expFmt').value!=='pdf';
     $('msg').textContent=dl?'ตรวจดูภาพ ปรับความชัด เลือกรูปแบบไฟล์ แล้วกดบันทึก':'กดค้างที่รูปเพื่อบันทึกลงเครื่อง';
-    expPreview(false); if(!dlg.open){ dlg.showModal(); $('expFmt').value='png'; $('pdfPageL').hidden=true; $('save').click(); }
+    expPreview(false); if(!dlg.open) dlg.showModal();
   }
   function pdfFromJpeg(jpg,w,h,mode){
     var pw,ph,iw,ih,ix=0,iy=0,k;
@@ -1359,13 +1465,7 @@ main{max-width:1400px}
     makeFinal(fmt).then(function(o){
       /* show the full-size file in the dialog so long-press works when download is blocked */
       var show=fmt==='pdf'?Promise.resolve():blobToData(o.blob).then(function(u){ clearTimeout(expT); $('out').style.webkitTouchCallout='default'; $('out').src=u; shown=true; });
-      return show.then(function(){
-        /* phone outside Claude: share sheet saves straight to Photos */
-        var file=null; try{ if(!(window.claude&&window.claude.use)&&fmt!=='pdf'&&matchMedia('(pointer:coarse)').matches){ var f=new File([o.blob],o.name,{type:o.blob.type}); if(navigator.canShare&&navigator.canShare({files:[f]})) file=f; } }catch(e){}
-        var down=function(){ if(!dl) throw {code:'unavailable'}; return dl.save({filename:o.name,data:o.blob}); };
-        if(!file) return down();
-        return navigator.share({files:[file]}).catch(function(e){ if(e&&e.name==='AbortError') throw {code:'declined'}; return down(); });
-      });
+      return show.then(function(){ if(!dl) throw {code:'unavailable'}; return dl.save({filename:o.name,data:o.blob}); });
     })
       .then(function(){ $('msg').textContent='ส่งไฟล์ให้บันทึกแล้ว'+(shown?' ถ้าไม่มีไฟล์ขึ้น ให้กดค้างที่รูปเพื่อบันทึก':''); })
       .catch(function(e){ var c=e&&e.code; $('msg').textContent=c==='declined'?'ยกเลิกการบันทึก':(shown?'ปุ่มบันทึกใช้ไม่ได้ในหน้านี้ ให้กดค้างที่รูปเพื่อบันทึก':'บันทึกไม่ได้')+(c?' ('+c+')':''); })
@@ -1503,7 +1603,7 @@ main{max-width:1400px}
       f:f,
       items:items.map(function(i){return {url:i.url,name:i.name,rar:i.rar,sta:i.sta,info:i.info||null};}),
       hero:heroUrl, avatar:avatarUrl, hv:{z:hv.z,x:hv.x,y:hv.y},
-      it:ITEMS.map(function(i){return {show:i.show,count:i.count,cap:i.cap,x:i.x,y:i.y,s:i.s,pick:i.pick};}),
+      it:ITEMS.map(function(i){return {show:i.show,count:i.count,cap:i.cap,x:i.x,y:i.y,s:i.s,pick:i.pick,custom:i.custom||undefined,key:i.custom?i.key:undefined,name:i.custom?i.name:undefined,url:i.custom?i.url:undefined,border:i.custom?!!i.border:undefined};}),
       edit:board.classList.contains('edit'),
       cItems:cItems.map(function(i){return {url:i.url,w:i.w,h:i.h};})
     };
@@ -1518,7 +1618,9 @@ main{max-width:1400px}
     heroUrl=st.hero||null; avatarUrl=st.avatar||null;
     var h=st.hv||{z:1,x:.5,y:.5}; hv.z=h.z; hv.x=h.x; hv.y=h.y;
     FIELDS.forEach(function(id){ if(st.f&&st.f[id]!=null) $(id).value=st.f[id]; });
+    ITEMS.splice(BUILTIN); DEFPOS.length=BUILTIN;
     ITEMS.forEach(function(it,i){var q=st.it&&st.it[i]; if(q){it.show=!!q.show;it.count=q.count||'';it.cap=q.cap||'';it.x=q.x;it.y=q.y;it.s=q.s; if(q.pick) it.pick=q.pick;}});
+    (st.it||[]).slice(BUILTIN).forEach(function(q){ if(q&&q.custom&&q.url){ ITEMS.push({key:q.key||('c'+(++cseq)),name:q.name||'อุปกรณ์',custom:true,url:q.url,x:q.x,y:q.y,s:q.s,show:!!q.show,count:q.count||'',cap:q.cap||'',border:!!q.border}); DEFPOS.push({x:q.x,y:q.y,s:q.s}); } });
     board.classList.toggle('edit',!!st.edit); $('editToggle').checked=!!st.edit;
     cItems=(st.cItems||[]).map(function(i){return {id:++cuid,url:i.url,w:i.w,h:i.h};});
     buildItemUI(); renderItems(); render(); posterSync(); cRender();
@@ -1571,6 +1673,7 @@ main{max-width:1400px}
     function ix(u){ if(!u) return null; var i=urls.indexOf(u); if(i<0){i=urls.length; urls.push(u);} return i; }
     st.items.forEach(function(i){i.img=ix(i.url); delete i.url;});
     st.cItems.forEach(function(i){i.img=ix(i.url); delete i.url;});
+    (st.it||[]).forEach(function(i){ if(i.url){i.img=ix(i.url); delete i.url;} });
     st.heroI=ix(st.hero); delete st.hero; st.avI=ix(st.avatar); delete st.avatar;
     var blobs=urls.map(function(u){return BLOBS[u]||null;});
     var proj={app:'skin-editor',v:1,savedAt:Date.now(),name:curProj.name,state:st,images:blobs,fonts:Object.keys(customFonts).map(function(n){return {name:n,data:customFonts[n]};})};
@@ -1597,6 +1700,7 @@ main{max-width:1400px}
       st.items=(st.items||[]).map(function(i){return {url:U(i.img),name:i.name,rar:i.rar,sta:i.sta,info:i.info||null};}).filter(function(i){return i.url;});
       st.cItems=(st.cItems||[]).map(function(i){return {url:U(i.img),w:i.w,h:i.h};}).filter(function(i){return i.url;});
       st.hero=U(st.heroI); st.avatar=U(st.avI);
+      (st.it||[]).forEach(function(i){ if(i.img!=null){ i.url=U(i.img); delete i.img; } });
       return restoreFonts(pj.fonts).then(function(){return st;});
     });
   }
@@ -2328,6 +2432,26 @@ main{max-width:1400px}
   $('pkQ').addEventListener('input',function(){ later(pkRender); }); $('pkAll').addEventListener('change',pkRender);
   $('pkClose').addEventListener('click',function(){ $('pkDlg').close(); });
   $('pkUse').addEventListener('click',function(){ var cb=pk.cb, sel=pk.sel.slice(); $('pkDlg').close(); if(cb&&sel.length) cb(sel); });
+  /* ---- quick library side panel (desktop 3-panel) ---- */
+  function qlRender(){
+    [['qlP',libToPoster],['qlC',libToCollage]].forEach(function(p){
+      var box=$(p[0]); if(!box) return;
+      var kind=box.dataset.kind, q=(box.querySelector('.qq').value||'').trim().toLowerCase(), g=box.querySelector('.qgrid'); g.innerHTML='';
+      var all=lib.filter(function(e){return !kind||(e.kind||'card')===kind;});
+      var list=all.filter(function(e){return !q||((e.name||'')+' '+(e.rar||'')).toLowerCase().indexOf(q)>=0;}).sort(function(a,b){return b.addedAt-a.addedAt;}).slice(0,60);
+      box.querySelector('.qcount').textContent=all.length+' รูป · แตะเพื่อเพิ่มเข้างาน';
+      if(!list.length){ var d=document.createElement('div'); d.className='qempty'; d.textContent=all.length?'ไม่พบรูปที่ค้นหา':'คลังยังว่าง เพิ่มรูปได้ที่แท็บ “คลังรูป” หรือสแกนภาพหน้าจอ'; g.appendChild(d); return; }
+      list.forEach(function(e){
+        var b=document.createElement('button'); b.type='button'; b.title=e.name||'';
+        var im=document.createElement('img'); im.alt=''; im.loading='lazy'; im.decoding='async'; im.src=e.url;
+        var sp=document.createElement('span'); sp.textContent=e.name||'การ์ด';
+        b.appendChild(im); b.appendChild(sp); b.addEventListener('click',function(){ p[1]([e]); }); g.appendChild(b);
+      });
+    });
+  }
+  ['qlP','qlC'].forEach(function(id){ var b=$(id); b.querySelector('.qq').addEventListener('input',function(){later(qlRender);}); b.querySelector('.qmore').addEventListener('click',function(){$('tabLib').click();}); });
+  var _libRender=libRender; libRender=function(){ _libRender.apply(this,arguments); later(qlRender); };
+  qlRender();
   $('pLib').addEventListener('click',function(){ openPicker({kind:'card',multi:true,title:'เลือกการ์ดสกินจากคลัง'},libToPoster); });
   $('heroLib').addEventListener('click',function(){ openPicker({kind:'hero',title:'เลือกรูปหลักจากคลัง'},function(es){ useHero(es[0],true); }); });
   $('avLib').addEventListener('click',function(){ openPicker({kind:'avatar',title:'เลือกรูปโปรไฟล์จากคลัง'},function(es){ useAvatar(es[0]); }); });
@@ -2388,6 +2512,12 @@ main{max-width:1400px}
   window.addEventListener('error',function(e){ onFault(e&&e.message); });
   window.addEventListener('unhandledrejection',function(e){ onFault(e&&e.reason&&e.reason.message); });
 })();
+</script>
+<footer class="sitefoot"><strong>✦ เรียงการ์ดสกิน</strong><span>เครื่องมือทำโปสเตอร์ขายไอดีเกม · ข้อมูลเก็บในเครื่องของคุณ ไม่อัปโหลดขึ้นเซิร์ฟเวอร์</span></footer>
+<script>
+if('serviceWorker' in navigator && /^https?:$/.test(location.protocol)){
+  window.addEventListener('load',function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); });
+}
 </script>
 </body>
 </html>
